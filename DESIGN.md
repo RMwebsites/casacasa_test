@@ -4,6 +4,9 @@
 - Type: Bagel Fat One (close to their fat retro wordmark) + Work Sans. No slogan used: factual headline (the name).
 - Quote is from Time Out Lisboa (named source). Prices left out: they change.
 
+## v2 (22 Dec 2026)
+The day house / night house idea now opens the page: the name is written twice, once on a sky-blue house by day and once on a burgundy house at night with one of the café's paper lanterns. Each half leads to its own tab below. Signature motion: night falls on the second house, once.
+
 ## Contrast (WCAG AA)
 | Pair | Ratio |
 |---|---|
